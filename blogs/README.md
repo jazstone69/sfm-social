@@ -4,3 +4,4 @@ Weekly JHA blog posts. Already written (don't repeat these topics):
 - 2026-11-02: Trench cave-ins: two October 2026 OSHA trench cases + OSHA trench rules in plain English. File: blogs/2026-11-02-trench-cave-ins-jha.md
 - 2026-11-09: Roof falls: three 2026 roofing cases (FL $349,754; Cal/OSHA $282,420; MS $12,295 to $82,182) + 6 ft rule, ladder 3 ft, Plan/Provide/Train. File: blogs/2026-11-09-roof-falls-jha.md
 - 2026-11-16: Cold stress + winter hazards (trench foot at 60°F, hypothermia above 40°F, snowy roofs, ice, JHA weather rows). File: blogs/2026-11-16-cold-stress-jha.md
+- 2026-11-23: Ladder safety: OSHA #3 most-cited (FY2025, 2,842), Illinois $265,868 case (Sept 2026), 1926.1053 rules, JHA ladder table. File: blogs/2026-11-23-ladder-safety-jha.md
