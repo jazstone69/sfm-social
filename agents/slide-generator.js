@@ -25,21 +25,21 @@ p{font-size:42px;line-height:1.35;color:#e6dcc4}
 const deco = `<div class="frame"></div><div class="dia" style="left:70px;top:58px">✦</div><div class="dia" style="right:70px;bottom:110px">✦</div>`;
 const foot = `<div class="foot">STONE FAMILIA MEDIA ✦ STORIES WORTH PASSING DOWN</div>`;
 const prompt = [
-`<div class="big">🎄</div><h1>I asked AI for a cozy holiday card.</h1><p>It gave me Santa in a <span class="gold">beige void.</span> Here's the fix 👉</p>`,
-`<h2>What I typed</h2><div class="box mono">holiday card, cozy</div><p>Two words. The AI had to guess <b class="gold">everything else.</b></p>`,
-`<h2>Add 3 things 🎁</h2><div class="list">🪟 Warm window light, snow outside<br>🎞️ 35mm film, soft grain<br>🔍 Close-up, blurry tree lights behind</div>`,
-`<h2>What I should have typed</h2><div class="box mono">Grandpa and grandkid decorating a tree, warm window light with snow outside, 35mm film with soft grain, close-up with blurry tree lights behind, cozy mood.</div>`,
-`<h1>Prompt Studio helps you build prompts <span class="gold">piece by piece.</span></h1><p>Free to try. <b>Pro is $19.</b></p><div class="box" style="text-align:center;font-weight:800">stonefamiliamedia.com/prompt-studio</div><p>One word: what are you making this season? 👇</p>`];
+`<div class="big">🔮</div><h1>I asked AI for my 2027 vision board.</h1><p>It looked like a poster from a <span class="gold">dentist's waiting room.</span> 3 fixes 👉</p>`,
+`<h2>Fix 1: put <span class="gold">your</span> goals in it.</h2><p>Not "success" and "happiness." Real stuff:</p><div class="list">🏡 A cabin with a porch<br>🎸 Learning guitar<br>🏃 Finishing a 5K</div>`,
+`<h2>Fix 2: give it <span class="gold">a look.</span></h2><div class="list">📰 Torn-paper collage<br>🎨 Gold and navy only<br>📷 Polaroids on a corkboard</div>`,
+`<h2>Fix 3: the full prompt</h2><div class="box mono">2027 vision board, torn-paper collage of polaroids on a corkboard: a cabin with a porch, a guitar, running shoes at a finish line. Gold and navy colors, warm morning light, hopeful mood.</div>`,
+`<h1>Prompt Studio helps you build prompts <span class="gold">piece by piece.</span></h1><p>Free to try. <b>Pro is $19.</b></p><div class="box" style="text-align:center;font-weight:800">stonefamiliamedia.com/prompt-studio</div><p>One word: what's on your 2027 board? 👇</p>`];
 const jha = [
-`<div class="big">🪜</div><h1>Ladders: <span class="gold">#3</span> on OSHA's most-cited list.</h1><p>3 checks before you climb 👉</p>`,
-`<h2>Check 1: <span class="gold">3 feet up.</span></h2><p>Going to a roof? The ladder sticks out at least 3 ft above the landing.</p>`,
-`<h2>Check 2: <span class="gold">1 out for every 4 up.</span></h2><p>Extension ladder 16 ft up the wall? The feet go about 4 ft out.</p>`,
-`<h2>Check 3: <span class="gold">the top isn't a step.</span></h2><p>Don't stand on the top cap or top step of a stepladder. Need higher? Get a taller ladder.</p>`,
-`<h1><span class="gold">$9.99 once.</span> No monthly fee.</h1><p>Our Job Hazard Analysis form. Works offline, no sign-up. Extension or step: which do you use most? 👇</p><div class="box" style="text-align:center;font-weight:800;font-size:36px">stonefamiliamedia.com/safety-form</div>`];
+`<div class="big">🔥</div><h1>Running a heater inside the build?</h1><p>Read this before you <span class="gold">close the doors</span> 👉</p>`,
+`<h2>Carbon monoxide has <span class="gold">no smell and no color.</span></h2><p>First signs: headache, dizziness, nausea. Too much can knock you out (OSHA).</p>`,
+`<h2>Generators stay <span class="gold">outside.</span></h2><div class="list">🚪 Fuel heaters need fresh air<br>📟 CO alarm where people work<br>👷 Nobody works alone in a closed-up space</div>`,
+`<h2>Put it in your JHA 📋</h2><div class="box"><div class="row"><span class="lab">Job step</span><span class="val">Heat a closed-in build</span></div><div class="row"><span class="lab">Hazard</span><span class="val">CO buildup</span></div><div class="row"><span class="lab">Risk</span><span class="pill" style="background:#c0392b;color:#fff">CRITICAL</span></div><div class="row"><span class="lab">Control</span><span class="val">Generator outside, vent</span></div><div class="row"><span class="lab">Check</span><span class="val">CO alarm, buddy</span></div></div>`,
+`<h1><span class="gold">$9.99 once.</span> No monthly fee.</h1><p>Our Job Hazard Analysis form. Works offline, no sign-up. How do you keep the crew warm on site? 👇</p><div class="box" style="text-align:center;font-weight:800;font-size:36px">stonefamiliamedia.com/safety-form</div>`];
 (async()=>{
   const out=process.argv[2]||'/mnt/project-files/agents/posts-week-nov-2'; fs.mkdirSync(out,{recursive:true});
   const b=await chromium.launch(); const pg=await b.newPage({viewport:{width:1080,height:1350}});
-  for (const [name,set] of [['holiday-card',prompt],['ladder-checks',jha]]) {
+  for (const [name,set] of [['vision-board',prompt],['heater-co',jha]]) {
     for (let i=0;i<set.length;i++){
       await pg.setContent(`<html><head><style>${css}</style></head><body>${deco}<div class="n">${i+1}/${set.length}</div><div class="wrap">${set[i]}</div>${foot}</body></html>`);
       await pg.waitForTimeout(150);
