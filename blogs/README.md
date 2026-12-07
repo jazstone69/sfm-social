@@ -6,3 +6,4 @@ Weekly JHA blog posts. Already written (don't repeat these topics):
 - 2026-11-16: Cold stress + winter hazards (trench foot at 60°F, hypothermia above 40°F, snowy roofs, ice, JHA weather rows). File: blogs/2026-11-16-cold-stress-jha.md
 - 2026-11-23: Ladder safety: OSHA #3 most-cited (FY2025, 2,842), Illinois $265,868 case (Sept 2026), 1926.1053 rules, JHA ladder table. File: blogs/2026-11-23-ladder-safety-jha.md
 - 2026-11-30: Carbon monoxide in closed-in winter builds: WorkSafeBC 2023 generator/heater case, OSHA CO warning, 50 ppm PEL, 624 US deaths 2022, JHA CO table. File: blogs/2026-11-30-carbon-monoxide-winter-jha.md
+- 2026-12-07: Rooftop snow removal: OSHA winter guidance (competent person, skylights), 16 injuries/deaths in 10 yrs, MA Feb 2015 cases, JHA snow table. File: blogs/2026-12-07-roof-snow-removal-jha.md

@@ -25,21 +25,21 @@ p{font-size:42px;line-height:1.35;color:#e6dcc4}
 const deco = `<div class="frame"></div><div class="dia" style="left:70px;top:58px">✦</div><div class="dia" style="right:70px;bottom:110px">✦</div>`;
 const foot = `<div class="foot">STONE FAMILIA MEDIA ✦ STORIES WORTH PASSING DOWN</div>`;
 const prompt = [
-`<div class="big">🔮</div><h1>I asked AI for my 2027 vision board.</h1><p>It looked like a poster from a <span class="gold">dentist's waiting room.</span> 3 fixes 👉</p>`,
-`<h2>Fix 1: put <span class="gold">your</span> goals in it.</h2><p>Not "success" and "happiness." Real stuff:</p><div class="list">🏡 A cabin with a porch<br>🎸 Learning guitar<br>🏃 Finishing a 5K</div>`,
-`<h2>Fix 2: give it <span class="gold">a look.</span></h2><div class="list">📰 Torn-paper collage<br>🎨 Gold and navy only<br>📷 Polaroids on a corkboard</div>`,
-`<h2>Fix 3: the full prompt</h2><div class="box mono">2027 vision board, torn-paper collage of polaroids on a corkboard: a cabin with a porch, a guitar, running shoes at a finish line. Gold and navy colors, warm morning light, hopeful mood.</div>`,
-`<h1>Prompt Studio helps you build prompts <span class="gold">piece by piece.</span></h1><p>Free to try. <b>Pro is $19.</b></p><div class="box" style="text-align:center;font-weight:800">stonefamiliamedia.com/prompt-studio</div><p>One word: what's on your 2027 board? 👇</p>`];
+`<div class="big">🐶</div><h1>I asked AI to make my dog a royal portrait.</h1><p>It gave me <span class="gold">a different dog.</span> Here's the fix 👉</p>`,
+`<h2>What I typed</h2><div class="box mono">my dog as a king, oil painting</div><p>The AI had never met my dog. It <b class="gold">made one up.</b></p>`,
+`<h2>Describe <span class="gold">your</span> dog 🐾</h2><div class="list">🎨 Coat: tan with a white chest<br>👂 Ears: one up, one flopped<br>👀 Face: gray muzzle, brown eyes</div>`,
+`<h2>The full prompt</h2><div class="box mono">Oil portrait of an old tan mutt with a white chest, one ear up and one flopped, gray muzzle, wearing a velvet crown and red cape, sitting on a throne, warm candlelight, museum painting style.</div>`,
+`<h1>Prompt Studio helps you build prompts <span class="gold">piece by piece.</span></h1><p>Free to try. <b>Pro is $19.</b></p><div class="box" style="text-align:center;font-weight:800">stonefamiliamedia.com/prompt-studio</div><p>One word: what's your pet's royal title? 👇</p>`];
 const jha = [
-`<div class="big">🔥</div><h1>Running a heater inside the build?</h1><p>Read this before you <span class="gold">close the doors</span> 👉</p>`,
-`<h2>Carbon monoxide has <span class="gold">no smell and no color.</span></h2><p>First signs: headache, dizziness, nausea. Too much can knock you out (OSHA).</p>`,
-`<h2>Generators stay <span class="gold">outside.</span></h2><div class="list">🚪 Fuel heaters need fresh air<br>📟 CO alarm where people work<br>👷 Nobody works alone in a closed-up space</div>`,
-`<h2>Put it in your JHA 📋</h2><div class="box"><div class="row"><span class="lab">Job step</span><span class="val">Heat a closed-in build</span></div><div class="row"><span class="lab">Hazard</span><span class="val">CO buildup</span></div><div class="row"><span class="lab">Risk</span><span class="pill" style="background:#c0392b;color:#fff">CRITICAL</span></div><div class="row"><span class="lab">Control</span><span class="val">Generator outside, vent</span></div><div class="row"><span class="lab">Check</span><span class="val">CO alarm, buddy</span></div></div>`,
-`<h1><span class="gold">$9.99 once.</span> No monthly fee.</h1><p>Our Job Hazard Analysis form. Works offline, no sign-up. How do you keep the crew warm on site? 👇</p><div class="box" style="text-align:center;font-weight:800;font-size:36px">stonefamiliamedia.com/safety-form</div>`];
+`<div class="big">❄️</div><h1>Shoveling snow off a roof?</h1><p>The snow isn't the only thing <span class="gold">hiding up there</span> 👉</p>`,
+`<h2>Snow hides <span class="gold">skylights.</span></h2><p>Workers clearing roofs have fallen right through them. Find and mark them first.</p>`,
+`<h2>Heavy snow + crew = <span class="gold">too much weight?</span></h2><p>OSHA says a competent person checks the roof can hold it before anyone goes up.</p>`,
+`<h2>Put it in your JHA 📋</h2><div class="box"><div class="row"><span class="lab">Job step</span><span class="val">Clear snow off roof</span></div><div class="row"><span class="lab">Hazard</span><span class="val">Fall, skylight, collapse</span></div><div class="row"><span class="lab">Risk</span><span class="pill" style="background:#c0392b;color:#fff">CRITICAL</span></div><div class="row"><span class="lab">Control</span><span class="val">Rake from ground</span></div><div class="row"><span class="lab">PPE</span><span class="val">Harness, non-slip boots</span></div></div>`,
+`<h1><span class="gold">$9.99 once.</span> No monthly fee.</h1><p>Our Job Hazard Analysis form. Works offline, no sign-up. Most snow you ever cleared off a roof? 👇</p><div class="box" style="text-align:center;font-weight:800;font-size:36px">stonefamiliamedia.com/safety-form</div>`];
 (async()=>{
   const out=process.argv[2]||'/mnt/project-files/agents/posts-week-nov-2'; fs.mkdirSync(out,{recursive:true});
   const b=await chromium.launch(); const pg=await b.newPage({viewport:{width:1080,height:1350}});
-  for (const [name,set] of [['vision-board',prompt],['heater-co',jha]]) {
+  for (const [name,set] of [['royal-pet',prompt],['roof-snow',jha]]) {
     for (let i=0;i<set.length;i++){
       await pg.setContent(`<html><head><style>${css}</style></head><body>${deco}<div class="n">${i+1}/${set.length}</div><div class="wrap">${set[i]}</div>${foot}</body></html>`);
       await pg.waitForTimeout(150);
