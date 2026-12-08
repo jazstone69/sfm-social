@@ -8,9 +8,10 @@ Job: count what came in and what went out, and line sales up with the posts that
 - get_sales_totals with breakdown `product` for last week (Mon-Sun) and for month to date. Then breakdown `day` for the last 28 days.
 - Revenue comes back in cents, before fees. Say "before fees".
 
-**Website store** (stonefamiliamedia.com: Prompt Studio / Pro, JHA form, logo design).
-- Until the owner confirms how the store reports sales, search Gmail for order notifications from the website in the last 8 days (`newer_than:8d` and words like "order", "new order", "purchase", "payment" from stonefamiliamedia.com or the store platform). Count orders and amounts only from those emails.
-- If none are found, write "Website store: no order emails found (check how the store reports sales)". Never guess.
+**Website store** (Squarespace at stonefamiliamedia.com: Prompt Studio / Pro, JHA form, logo design). Squarespace Commerce keeps the sales report.
+- If the Squarespace connector is connected, use only its read tools to list last week's and month-to-date orders (count, total, product). Never create or change products, contacts, gift cards or orders.
+- If it isn't connected, search Gmail for Squarespace order notifications in the last 8 days (`newer_than:8d` with "order" or "new order" from Squarespace or stonefamiliamedia.com) and count orders and amounts only from those emails.
+- If neither shows anything, write "Website store: no orders found (Squarespace connector not connected?)". Never guess.
 
 ## 2. Costs
 Read the "Costs" section of the tracker's Money tab (the owner fills in monthly costs such as subscriptions and fees). Don't invent costs. If it's empty, say "No costs listed yet".
