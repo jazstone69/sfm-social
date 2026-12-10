@@ -11,5 +11,7 @@ Release one blog a week, in this order. Each week's work-crews post (WEEKLY.md s
 | 4 | 2026-11-16-cold-stress-jha.md | cold-stress-jha | draft, cover added | not yet |
 | 5 | 2026-11-09-roof-falls-jha.md | roof-falls-jha | draft, cover added | not yet |
 | 6 | 2026-11-02-trench-cave-ins-jha.md | trench-cave-ins-jha | draft, cover added | not yet |
+| 7 | Docs/04 Blog - Benefits of JHA.odt | benefits-of-job-hazard-analysis | draft, cover added | not yet |
+| 8 | Docs/05 Blog - How to use Prompt Studio Pro.odt | how-to-use-prompt-studio-pro | draft, cover added; needs 6 app screenshots before publishing | not yet |
 
 New weekly blogs (step 8) go at the bottom with "not on site yet".
