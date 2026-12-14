@@ -36,7 +36,7 @@ From the KOSHS alert's recommendations and a workers' comp insurer's holiday lig
 - **Don't work wet.** The alert warns against electrical work in wet environments unless proper precautions are taken ([KOSHS](https://kiprc.uky.edu/sites/default/files/2026-07/hazard-alert-workers-killed-while-installing-light-fixtures_acc.pdf)), which matters for outdoor lights in December.
 - **Three points of contact, hands free.** Don't carry tools or light strands up the ladder; use a hook and pulley, keep three points of contact, and don't overreach ([CompSource Mutual](https://www.compsourcemutual.com/resources/safety-library/holiday-lighting-safety-talk/)).
 - **Fall protection on roofs.** Anyone working at heights should have appropriate fall protection, such as a harness, lanyard and roof anchor ([CompSource Mutual](https://www.compsourcemutual.com/resources/safety-library/holiday-lighting-safety-talk/)).
-- **Look up before you raise a pole.** Know where the overhead lines are before anyone lifts an extension pole or ladder near them ([OSHA](https://www.osha.gov/news/newsreleases/osha-national-news-release/20231130)).
+- **Look up before you raise a pole.** In the Akron case, it was an extension pole touching a high-voltage line that killed the worker ([OSHA](https://www.osha.gov/news/newsreleases/osha-national-news-release/20231130)). Put "check for overhead lines" on the plan before anyone lifts a pole or ladder outside.
 
 ## Where a JHA helps
 
