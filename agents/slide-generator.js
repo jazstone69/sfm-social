@@ -25,21 +25,21 @@ p{font-size:42px;line-height:1.35;color:#e6dcc4}
 const deco = `<div class="frame"></div><div class="dia" style="left:70px;top:58px">✦</div><div class="dia" style="right:70px;bottom:110px">✦</div>`;
 const foot = `<div class="foot">STONE FAMILIA MEDIA ✦ STORIES WORTH PASSING DOWN</div>`;
 const prompt = [
-`<div class="big">🐶</div><h1>I asked AI to make my dog a royal portrait.</h1><p>It gave me <span class="gold">a different dog.</span> Here's the fix 👉</p>`,
-`<h2>What I typed</h2><div class="box mono">my dog as a king, oil painting</div><p>The AI had never met my dog. It <b class="gold">made one up.</b></p>`,
-`<h2>Describe <span class="gold">your</span> dog 🐾</h2><div class="list">🎨 Coat: tan with a white chest<br>👂 Ears: one up, one flopped<br>👀 Face: gray muzzle, brown eyes</div>`,
-`<h2>The full prompt</h2><div class="box mono">Oil portrait of an old tan mutt with a white chest, one ear up and one flopped, gray muzzle, wearing a velvet crown and red cape, sitting on a throne, warm candlelight, museum painting style.</div>`,
-`<h1>Prompt Studio helps you build prompts <span class="gold">piece by piece.</span></h1><p>Free to try. <b>Pro is $19.</b></p><div class="box" style="text-align:center;font-weight:800">stonefamiliamedia.com/prompt-studio</div><p>One word: what's your pet's royal title? 👇</p>`];
+`<div class="big">🎁</div><h1>You've got a few days left and <span class="gold">zero gift ideas.</span></h1><p>Breathe. Make one with AI 👉</p>`,
+`<h2>What most people type</h2><div class="box mono">funny gift for my brother</div><p>AI doesn't know your brother. You get <b class="gold">a generic mug joke.</b></p>`,
+`<h2>Tell it about <span class="gold">them</span> 💡</h2><div class="list">🎣 Loves: fishing, bad puns<br>🎨 Colors: green and orange<br>😂 Inside joke: "the one that got away"</div>`,
+`<h2>The full prompt</h2><div class="box mono">Retro poster of a proud fisherman holding a tiny fish, title "The One That Got Away (Again)", green and orange, bold 70s lettering, print-ready.</div>`,
+`<h1>Prompt Studio helps you build prompts <span class="gold">piece by piece.</span></h1><p>Free to try. <b>Pro is $19.</b></p><div class="box" style="text-align:center;font-weight:800">stonefamiliamedia.com/prompt-studio</div><p>Who's the hardest person on your list? 👇</p>`];
 const jha = [
-`<div class="big">❄️</div><h1>Shoveling snow off a roof?</h1><p>The snow isn't the only thing <span class="gold">hiding up there</span> 👉</p>`,
-`<h2>Snow hides <span class="gold">skylights.</span></h2><p>Workers clearing roofs have fallen right through them. Find and mark them first.</p>`,
-`<h2>Heavy snow + crew = <span class="gold">too much weight?</span></h2><p>OSHA says a competent person checks the roof can hold it before anyone goes up.</p>`,
-`<h2>Put it in your JHA 📋</h2><div class="box"><div class="row"><span class="lab">Job step</span><span class="val">Clear snow off roof</span></div><div class="row"><span class="lab">Hazard</span><span class="val">Fall, skylight, collapse</span></div><div class="row"><span class="lab">Risk</span><span class="pill" style="background:#c0392b;color:#fff">CRITICAL</span></div><div class="row"><span class="lab">Control</span><span class="val">Rake from ground</span></div><div class="row"><span class="lab">PPE</span><span class="val">Harness, non-slip boots</span></div></div>`,
-`<h1><span class="gold">$9.99 once.</span> No monthly fee.</h1><p>Our Job Hazard Analysis form. Works offline, no sign-up. Most snow you ever cleared off a roof? 👇</p><div class="box" style="text-align:center;font-weight:800;font-size:36px">stonefamiliamedia.com/safety-form</div>`];
+`<div class="big">💡</div><h1>Hanging lights or swapping a fixture at work?</h1><p>Cold hands, a ladder and <span class="gold">a wire you didn't test</span> 👉</p>`,
+`<h2>"Routine" lighting work <span class="gold">kills.</span></h2><p>Kentucky's safety program reported 2 workers electrocuted in 2025 while working on light fixtures.</p>`,
+`<h2>Test before <span class="gold">you touch.</span></h2><p>Shut it off, lock it out, and check with a tester. "Off" isn't the same as dead.</p>`,
+`<h2>Put it in your JHA 📋</h2><div class="box"><div class="row"><span class="lab">Job step</span><span class="val">Replace light fixture</span></div><div class="row"><span class="lab">Hazard</span><span class="val">Shock, fall off ladder</span></div><div class="row"><span class="lab">Risk</span><span class="pill" style="background:#c0392b;color:#fff">CRITICAL</span></div><div class="row"><span class="lab">Control</span><span class="val">Lock out, test, 3 points</span></div><div class="row"><span class="lab">PPE</span><span class="val">Rated gloves, tester</span></div></div>`,
+`<h1><span class="gold">$9.99 once.</span> No monthly fee.</h1><p>Our Job Hazard Analysis form. Works offline, no sign-up. Ever been bit by a "dead" wire? 👇</p><div class="box" style="text-align:center;font-weight:800;font-size:36px">stonefamiliamedia.com/safety-form</div>`];
 (async()=>{
   const out=process.argv[2]||'/mnt/project-files/agents/posts-week-nov-2'; fs.mkdirSync(out,{recursive:true});
   const b=await chromium.launch(); const pg=await b.newPage({viewport:{width:1080,height:1350}});
-  for (const [name,set] of [['royal-pet',prompt],['roof-snow',jha]]) {
+  for (const [name,set] of [['gift-idea',prompt],['light-fixture',jha]]) {
     for (let i=0;i<set.length;i++){
       await pg.setContent(`<html><head><style>${css}</style></head><body>${deco}<div class="n">${i+1}/${set.length}</div><div class="wrap">${set[i]}</div>${foot}</body></html>`);
       await pg.waitForTimeout(150);

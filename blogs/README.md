@@ -7,3 +7,4 @@ Weekly JHA blog posts. Already written (don't repeat these topics):
 - 2026-11-23: Ladder safety: OSHA #3 most-cited (FY2025, 2,842), Illinois $265,868 case (Sept 2026), 1926.1053 rules, JHA ladder table. File: blogs/2026-11-23-ladder-safety-jha.md
 - 2026-11-30: Carbon monoxide in closed-in winter builds: WorkSafeBC 2023 generator/heater case, OSHA CO warning, 50 ppm PEL, 624 US deaths 2022, JHA CO table. File: blogs/2026-11-30-carbon-monoxide-winter-jha.md
 - 2026-12-07: Rooftop snow removal: OSHA winter guidance (competent person, skylights), 16 injuries/deaths in 10 yrs, MA Feb 2015 cases, JHA snow table. File: blogs/2026-12-07-roof-snow-removal-jha.md
+- 2026-12-14: Lighting work and holiday lights: KOSHS July 2026 alert (2 KY electrocutions 2025), OSHA Akron power-line case, LOTO #3 / ladders #5 FY2026 prelim, JHA lighting table. File: blogs/2026-12-14-light-fixtures-holiday-lights-jha.md
